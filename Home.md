@@ -2,6 +2,7 @@
 
 - [Java EE 7 のテクノロジー](http://www.oracle.com/technetwork/jp/java/javaee/tech/index.html)
 - [Downloads · WildFly](http://wildfly.org/downloads/)
+- [Documentation - WildFly 8 - Project Documentation Editor](https://docs.jboss.org/author/display/WFLY8/Documentation)
 - [Admin Guide - WildFly 8 - Project Documentation Editor](https://docs.jboss.org/author/display/WFLY8/Admin+Guide)
 - [WildFly Maven Plugin - Introduction](https://docs.jboss.org/wildfly/plugins/maven/latest/index.html)
 - [JavaEE 6 Tutorial - JBoss AS 7.1 - Project Documentation Editor](https://docs.jboss.org/author/display/AS71/JavaEE+6+Tutorial)
